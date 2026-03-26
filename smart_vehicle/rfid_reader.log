@@ -1,0 +1,247 @@
+2026-03-26 11:18:16,598 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 11:18:16,937 [INFO] [MQTT] ✅ Connected to broker.emqx.io:1883
+2026-03-26 11:18:16,937 [INFO] ==================================================
+2026-03-26 11:18:16,937 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 11:18:16,937 [INFO]  Connecting to : 10.4.0.53:5001
+2026-03-26 11:18:16,950 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 11:18:16,950 [INFO] ==================================================
+2026-03-26 11:18:26,954 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:18:41,968 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:18:56,978 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:19:11,995 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:19:27,010 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:19:42,013 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:19:57,021 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:20:12,036 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:20:27,045 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:20:42,056 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:20:57,058 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:21:12,066 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:21:27,071 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:21:42,078 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 11:22:31,310 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 11:22:31,496 [INFO] [MQTT] ✅ Connected to broker.emqx.io:1883
+2026-03-26 11:22:31,496 [INFO] ==================================================
+2026-03-26 11:22:31,496 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 11:22:31,496 [INFO]  Connecting to : 172.31.33.74:5100
+2026-03-26 11:22:31,496 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 11:22:31,496 [INFO] ==================================================
+2026-03-26 11:22:31,518 [INFO] [CLIENT] ✅ Connected to 172.31.33.74:5100
+2026-03-26 11:23:58,856 [INFO] [RAW] >>> 'E2801191A5040074FD526C10'
+2026-03-26 11:23:58,865 [INFO] 
+2026-03-26 11:23:58,865 [INFO] =============================================
+2026-03-26 11:23:58,865 [INFO]   FLAG         : IN
+2026-03-26 11:23:58,865 [INFO]   EPC Received : E2801191A5040074FD526C10
+2026-03-26 11:23:58,865 [INFO]   Timestamp    : 26-03-2026 11:23
+2026-03-26 11:23:58,865 [INFO]   Gate         : Entry Gate
+2026-03-26 11:23:58,905 [INFO] [MQTT] Published scan → rfid/scan
+2026-03-26 11:23:58,905 [INFO]   ✅ PASS
+2026-03-26 11:23:58,905 [INFO]   Employee  : Neha Sahu
+2026-03-26 11:23:58,907 [INFO]   EMP ID    : E002
+2026-03-26 11:23:58,907 [INFO]   Mob No.   : 9123456780
+2026-03-26 11:23:58,907 [INFO]   Vehicle   : MP09CD5678
+2026-03-26 11:23:58,907 [INFO] [MQTT] Published gate open → Entry_gate_open
+2026-03-26 11:23:58,938 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C10
+2026-03-26 11:23:58,938 [INFO] =============================================
+2026-03-26 11:25:47,710 [INFO] [RAW] >>> '{"EPC_ID":"E2801191A5040074FD526C10","TIMESTAMP":"26-03-26 11:25","FLAG":"IN"}'
+2026-03-26 11:25:47,720 [INFO] 
+2026-03-26 11:25:47,723 [INFO] =============================================
+2026-03-26 11:25:47,723 [INFO]   FLAG         : IN
+2026-03-26 11:25:47,723 [INFO]   EPC Received : E2801191A5040074FD526C10
+2026-03-26 11:25:47,723 [INFO]   Timestamp    : 26-03-2026 11:25
+2026-03-26 11:25:47,729 [INFO]   Gate         : Entry Gate
+2026-03-26 11:25:47,767 [INFO] [MQTT] Published scan → rfid/scan
+2026-03-26 11:25:47,767 [INFO]   ✅ PASS
+2026-03-26 11:25:47,767 [INFO]   Employee  : Neha Sahu
+2026-03-26 11:25:47,770 [INFO]   EMP ID    : E002
+2026-03-26 11:25:47,770 [INFO]   Mob No.   : 9123456780
+2026-03-26 11:25:47,770 [INFO]   Vehicle   : MP09CD5678
+2026-03-26 11:25:47,771 [INFO] [MQTT] Published gate open → Entry_gate_open
+2026-03-26 11:25:47,776 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C10
+2026-03-26 11:25:47,777 [INFO] =============================================
+2026-03-26 11:26:28,770 [INFO] [RAW] >>> '{"EPC_ID":"E2801191A5040074FD526C10","TIMESTAMP":"26-03-26 11:26","FLAG":"OUT"}'
+2026-03-26 11:26:28,770 [INFO] 
+2026-03-26 11:26:28,770 [INFO] =============================================
+2026-03-26 11:26:28,770 [INFO]   FLAG         : IN
+2026-03-26 11:26:28,770 [INFO]   EPC Received : E2801191A5040074FD526C10
+2026-03-26 11:26:28,770 [INFO]   Timestamp    : 26-03-2026 11:26
+2026-03-26 11:26:28,770 [INFO]   Gate         : Entry Gate
+2026-03-26 11:26:28,770 [INFO] [MQTT] Published scan → rfid/scan
+2026-03-26 11:26:28,770 [INFO]   ✅ PASS
+2026-03-26 11:26:28,770 [INFO]   Employee  : Neha Sahu
+2026-03-26 11:26:28,786 [INFO]   EMP ID    : E002
+2026-03-26 11:26:28,786 [INFO]   Mob No.   : 9123456780
+2026-03-26 11:26:28,786 [INFO]   Vehicle   : MP09CD5678
+2026-03-26 11:26:28,786 [INFO] [MQTT] Published gate open → Entry_gate_open
+2026-03-26 11:26:28,786 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C10
+2026-03-26 11:26:28,786 [INFO] =============================================
+2026-03-26 11:42:38,530 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 11:42:38,530 [INFO] ==================================================
+2026-03-26 11:42:38,530 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 11:42:38,530 [INFO]  Connecting to : 172.31.33.74:5100
+2026-03-26 11:42:38,530 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 11:42:38,530 [INFO] ==================================================
+2026-03-26 11:42:38,545 [INFO] [CLIENT] ✅ Connected to 172.31.33.74:5100
+2026-03-26 11:44:13,534 [INFO] [RAW] >>> '{"EPC_ID":"E2801191A5040074FD526C1C","TIMESTAMP":"26-03-26 11:44","FLAG":"IN"}'
+2026-03-26 11:44:13,550 [INFO] 
+2026-03-26 11:44:13,550 [INFO] =============================================
+2026-03-26 11:44:13,550 [INFO]   FLAG         : IN
+2026-03-26 11:44:13,550 [INFO]   EPC Received : E2801191A5040074FD526C1C
+2026-03-26 11:44:13,550 [INFO]   Timestamp    : 26-03-2026 11:44
+2026-03-26 11:44:13,550 [INFO]   Gate         : Entry Gate
+2026-03-26 11:44:13,582 [INFO]   ✅ PASS
+2026-03-26 11:44:13,582 [INFO]   Employee  : Pari
+2026-03-26 11:44:13,582 [INFO]   EMP ID    : E005
+2026-03-26 11:44:13,582 [INFO]   Mob No.   : 8790234578
+2026-03-26 11:44:13,584 [INFO]   Vehicle   : MP08GR2365
+2026-03-26 11:44:13,614 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C1C
+2026-03-26 11:44:13,614 [INFO] =============================================
+2026-03-26 12:27:06,790 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 12:27:06,790 [INFO] ==================================================
+2026-03-26 12:27:06,790 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 12:27:06,790 [INFO]  Connecting to : 172.31.33.74:5100
+2026-03-26 12:27:06,790 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 12:27:06,790 [INFO] ==================================================
+2026-03-26 12:27:06,807 [INFO] [CLIENT] ✅ Connected to 172.31.33.74:5100
+2026-03-26 15:19:08,171 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 15:19:08,171 [INFO] ==================================================
+2026-03-26 15:19:08,171 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 15:19:08,176 [INFO]  Connecting to : 172.31.33.74:5100
+2026-03-26 15:19:08,176 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 15:19:08,176 [INFO] ==================================================
+2026-03-26 15:19:08,699 [INFO] [CLIENT] ✅ Connected to 172.31.33.74:5100
+2026-03-26 15:19:31,114 [INFO] [RAW] >>> 'E2801191A5040074FD526C1C'
+2026-03-26 15:19:31,185 [INFO] 
+2026-03-26 15:19:31,185 [INFO] =============================================
+2026-03-26 15:19:31,185 [INFO]   FLAG         : IN
+2026-03-26 15:19:31,185 [INFO]   EPC Received : E2801191A5040074FD526C1C
+2026-03-26 15:19:31,185 [INFO]   Timestamp    : 26-03-2026 15:19
+2026-03-26 15:19:31,185 [INFO]   Gate         : Entry Gate
+2026-03-26 15:19:31,249 [INFO]   ✅ PASS
+2026-03-26 15:19:31,252 [INFO]   Employee  : Pari
+2026-03-26 15:19:31,252 [INFO]   EMP ID    : E005
+2026-03-26 15:19:31,252 [INFO]   Mob No.   : 8790234578
+2026-03-26 15:19:31,252 [INFO]   Vehicle   : MP08GR2365
+2026-03-26 15:19:31,293 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C1C
+2026-03-26 15:19:31,293 [INFO] =============================================
+2026-03-26 16:09:04,350 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 16:09:04,350 [INFO] ==================================================
+2026-03-26 16:09:04,350 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 16:09:04,350 [INFO]  Connecting to : 172.31.33.74:5100
+2026-03-26 16:09:04,350 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 16:09:04,350 [INFO] ==================================================
+2026-03-26 16:09:04,371 [INFO] [CLIENT] ✅ Connected to 172.31.33.74:5100
+2026-03-26 16:09:47,604 [INFO] [RAW] >>> 'E2801191A5040074FD526C1C'
+2026-03-26 16:09:47,653 [INFO] 
+2026-03-26 16:09:47,654 [INFO] =============================================
+2026-03-26 16:09:47,654 [INFO]   FLAG         : IN
+2026-03-26 16:09:47,654 [INFO]   EPC Received : E2801191A5040074FD526C1C
+2026-03-26 16:09:47,654 [INFO]   Timestamp    : 26-03-2026 16:09
+2026-03-26 16:09:47,654 [INFO]   Gate         : Entry Gate
+2026-03-26 16:09:47,682 [INFO]   ✅ PASS
+2026-03-26 16:09:47,684 [INFO]   Employee  : Pari
+2026-03-26 16:09:47,684 [INFO]   EMP ID    : E005
+2026-03-26 16:09:47,684 [INFO]   Mob No.   : 8790234578
+2026-03-26 16:09:47,684 [INFO]   Vehicle   : MP08GR2365
+2026-03-26 16:09:47,710 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C1C
+2026-03-26 16:09:47,711 [INFO] =============================================
+2026-03-26 16:16:09,733 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 16:16:10,061 [INFO] [MQTT] ✅ Connected to broker.emqx.io:1883
+2026-03-26 16:16:10,061 [INFO] ==================================================
+2026-03-26 16:16:10,061 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 16:16:10,061 [INFO]  Connecting to : 172.31.33.74:5100
+2026-03-26 16:16:10,061 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 16:16:10,061 [INFO] ==================================================
+2026-03-26 16:16:10,165 [INFO] [CLIENT] ✅ Connected to 172.31.33.74:5100
+2026-03-26 16:16:29,976 [INFO] [RAW] >>> 'E2801191A5040074FD526C1C'
+2026-03-26 16:16:29,990 [INFO] 
+2026-03-26 16:16:29,997 [INFO] =============================================
+2026-03-26 16:16:29,998 [INFO]   FLAG         : IN
+2026-03-26 16:16:29,998 [INFO]   EPC Received : E2801191A5040074FD526C1C
+2026-03-26 16:16:30,000 [INFO]   Timestamp    : 26-03-2026 16:16
+2026-03-26 16:16:30,002 [INFO]   Gate         : Entry Gate
+2026-03-26 16:16:30,067 [INFO] [MQTT] Published scan → rfid/scan
+2026-03-26 16:16:30,071 [INFO]   ✅ PASS
+2026-03-26 16:16:30,071 [INFO]   Employee  : Pari
+2026-03-26 16:16:30,071 [INFO]   EMP ID    : E005
+2026-03-26 16:16:30,071 [INFO]   Mob No.   : 8790234578
+2026-03-26 16:16:30,071 [INFO]   Vehicle   : MP08GR2365
+2026-03-26 16:16:30,071 [INFO] [MQTT] Published gate open → Entry_gate_open
+2026-03-26 16:16:30,134 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C1C
+2026-03-26 16:16:30,136 [INFO] =============================================
+2026-03-26 16:25:05,472 [INFO] [RAW] >>> 'E2801191A5040074FD526C15'
+2026-03-26 16:25:05,489 [INFO] 
+2026-03-26 16:25:05,491 [INFO] =============================================
+2026-03-26 16:25:05,491 [INFO]   FLAG         : IN
+2026-03-26 16:25:05,492 [INFO]   EPC Received : E2801191A5040074FD526C15
+2026-03-26 16:25:05,492 [INFO]   Timestamp    : 26-03-2026 16:25
+2026-03-26 16:25:05,494 [INFO]   Gate         : Entry Gate
+2026-03-26 16:25:05,505 [INFO] [MQTT] Published scan → rfid/scan
+2026-03-26 16:25:05,507 [INFO]   ✅ PASS
+2026-03-26 16:25:05,509 [INFO]   Employee  : Aanya Jain
+2026-03-26 16:25:05,510 [INFO]   EMP ID    : E003
+2026-03-26 16:25:05,512 [INFO]   Mob No.   : 9988776655
+2026-03-26 16:25:05,514 [INFO]   Vehicle   : MP09EF9012
+2026-03-26 16:25:05,517 [INFO] [MQTT] Published gate open → Entry_gate_open
+2026-03-26 16:25:05,522 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C15
+2026-03-26 16:25:05,522 [INFO] =============================================
+2026-03-26 16:45:36,985 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 16:45:37,285 [INFO] [MQTT] ✅ Connected to broker.emqx.io:1883
+2026-03-26 16:45:37,285 [INFO] ==================================================
+2026-03-26 16:45:37,285 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 16:45:37,285 [INFO]  Connecting to : 172.31.33.74:5100
+2026-03-26 16:45:37,285 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 16:45:37,285 [INFO] ==================================================
+2026-03-26 16:45:37,315 [INFO] [CLIENT] ✅ Connected to 172.31.33.74:5100
+2026-03-26 16:45:45,375 [INFO] [RAW] >>> 'E2801191A5040074FD526C16'
+2026-03-26 16:45:45,387 [INFO] 
+2026-03-26 16:45:45,387 [INFO] =============================================
+2026-03-26 16:45:45,387 [INFO]   FLAG         : IN
+2026-03-26 16:45:45,387 [INFO]   EPC Received : E2801191A5040074FD526C16
+2026-03-26 16:45:45,387 [INFO]   Timestamp    : 26-03-2026 16:45
+2026-03-26 16:45:45,387 [INFO]   Gate         : Entry Gate
+2026-03-26 16:45:45,419 [INFO] [MQTT] Published scan → rfid/scan
+2026-03-26 16:45:45,419 [INFO]   ✅ PASS
+2026-03-26 16:45:45,419 [INFO]   Employee  : Kartikay Sharma
+2026-03-26 16:45:45,419 [INFO]   EMP ID    : E004
+2026-03-26 16:45:45,419 [INFO]   Mob No.   : 9087645321
+2026-03-26 16:45:45,419 [INFO]   Vehicle   : MP13DF6789
+2026-03-26 16:45:45,419 [INFO] [MQTT] Published gate open → Entry_gate_open
+2026-03-26 16:45:45,445 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C16
+2026-03-26 16:45:45,445 [INFO] =============================================
+2026-03-26 16:52:45,605 [INFO] [DB] ✅ Connection pool initialised
+2026-03-26 16:52:45,894 [INFO] [MQTT] ✅ Connected to broker.emqx.io:1883
+2026-03-26 16:52:45,894 [INFO] ==================================================
+2026-03-26 16:52:45,894 [INFO]  Smart Vehicle Tracking — RFID TCP Client
+2026-03-26 16:52:45,894 [INFO]  Connecting to : 172.31.33.74:5100
+2026-03-26 16:52:45,897 [INFO]  Gates         : Entry Gate, Exit Gate
+2026-03-26 16:52:45,897 [INFO] ==================================================
+2026-03-26 16:52:55,901 [WARNING] [CLIENT] Lost: timed out. Retry in 5s...
+2026-03-26 16:53:00,990 [INFO] [CLIENT] ✅ Connected to 172.31.33.74:5100
+2026-03-26 16:53:11,632 [INFO] [RAW] >>> 'E2801191A5040074FD526C16'
+2026-03-26 16:53:11,632 [INFO] 
+2026-03-26 16:53:11,648 [INFO] =============================================
+2026-03-26 16:53:11,648 [INFO]   FLAG         : IN
+2026-03-26 16:53:11,648 [INFO]   EPC Received : E2801191A5040074FD526C16
+2026-03-26 16:53:11,648 [INFO]   Timestamp    : 26-03-2026 16:53
+2026-03-26 16:53:11,653 [INFO]   Gate         : Entry Gate
+2026-03-26 16:53:11,678 [INFO] [MQTT] Published scan → rfid/scan
+2026-03-26 16:53:11,678 [INFO]   ✅ PASS
+2026-03-26 16:53:11,678 [INFO]   Employee  : Kartikay Sharma
+2026-03-26 16:53:11,678 [INFO]   EMP ID    : E004
+2026-03-26 16:53:11,693 [INFO]   Mob No.   : 9087645321
+2026-03-26 16:53:11,693 [INFO]   Vehicle   : MP13DF6789
+2026-03-26 16:53:11,694 [INFO] [MQTT] Published gate open → Entry_gate_open
+2026-03-26 16:53:11,742 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C16
+2026-03-26 16:53:11,742 [INFO] =============================================
+2026-03-26 16:53:33,642 [INFO] [RAW] >>> 'E2801191A5040074FD526C20'
+2026-03-26 16:53:33,642 [INFO] 
+2026-03-26 16:53:33,642 [INFO] =============================================
+2026-03-26 16:53:33,642 [INFO]   FLAG         : IN
+2026-03-26 16:53:33,654 [INFO]   EPC Received : E2801191A5040074FD526C20
+2026-03-26 16:53:33,654 [INFO]   Timestamp    : 26-03-2026 16:53
+2026-03-26 16:53:33,654 [INFO]   Gate         : Entry Gate
+2026-03-26 16:53:33,662 [INFO] [MQTT] Published scan → rfid/scan
+2026-03-26 16:53:33,663 [INFO]   ❌ FAIL — EPC not found in master data!
+2026-03-26 16:53:33,702 [INFO] [DB] ✅ IN record inserted for EPC E2801191A5040074FD526C20
+2026-03-26 16:53:33,704 [INFO] =============================================

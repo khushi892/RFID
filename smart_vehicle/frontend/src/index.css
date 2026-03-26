@@ -1,0 +1,18 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --gold:   #a89044;
+  --gold-l: #c8aa5a;
+  --blue:   #005ba1;
+  --blue-l: #1a78c2;
+  --red:    #e23827;
+  --bg:     #f0f4f9;
+  --card:   #ffffff;
+  --border: #e2e8f0;
+  --text:   #1a2233;
+  --muted:  #6b7a99;
+  --sidebar-w: 240px;
+}
+body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); }
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #c5d3e8; border-radius: 4px; }
